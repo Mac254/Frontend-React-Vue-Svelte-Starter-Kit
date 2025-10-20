@@ -1,0 +1,24 @@
+{
+  "name": "steve-universal-starter",
+  "version": "1.0.0",
+  "description": "Universal CLI tool to scaffold Svelte, Vue, or React projects with pre-configured components, Tailwind CSS, and GSAP animations",
+  "scripts": {
+    "help": "echo 'Usage: ./setup.sh <project-name> <framework> (svelte|vue|react)'"
+  },
+  "keywords": [
+    "svelte",
+    "vue",
+    "react",
+    "starter",
+    "cli",
+    "scaffolding",
+    "vite",
+    "tailwind"
+  ],
+  "author": "Steve",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/steve-universal-starter"
+  }
+}
